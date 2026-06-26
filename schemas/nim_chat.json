@@ -1,0 +1,26 @@
+{
+  "name": "nim_chat",
+  "description": "Send a standard chat prompt to an NVIDIA NIM LLM.",
+  "parameters": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "prompt": {
+        "type": "string",
+        "description": "Prompt to send to the model"
+      },
+      "model": {
+        "type": "string",
+        "description": "Model ID. Default is nvidia/llama-3.1-nemotron-70b-instruct."
+      },
+      "systemPrompt": {
+        "type": "string",
+        "description": "Optional system prompt"
+      }
+    },
+    "required": [
+      "prompt"
+    ],
+    "additionalProperties": false
+  }
+}

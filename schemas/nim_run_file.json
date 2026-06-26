@@ -1,0 +1,36 @@
+{
+  "name": "nim_run_file",
+  "description": "Send file content to an NVIDIA NIM LLM with an instruction. Writes result directly to an output file to keep token usage low.",
+  "parameters": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "inputFile": {
+        "type": "string",
+        "description": "Absolute path to the input file to read"
+      },
+      "outputFile": {
+        "type": "string",
+        "description": "Absolute path to the output file to write the result"
+      },
+      "instruction": {
+        "type": "string",
+        "description": "The instructions or query to process the file"
+      },
+      "model": {
+        "type": "string",
+        "description": "Model ID. Default is nvidia/llama-3.1-nemotron-70b-instruct."
+      },
+      "systemPrompt": {
+        "type": "string",
+        "description": "Optional system prompt to guide the model"
+      }
+    },
+    "required": [
+      "inputFile",
+      "outputFile",
+      "instruction"
+    ],
+    "additionalProperties": false
+  }
+}
